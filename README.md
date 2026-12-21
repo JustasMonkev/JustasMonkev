@@ -10,6 +10,8 @@ Merged pull requests in some of the biggest testing & tooling projects:
 
 | Project | Contribution |
 |---|---|
+| [NVIDIA/AutoFA](https://github.com/NVIDIA/AutoFA) | 🐛 [Fixed a crash when adding up token counts](https://github.com/NVIDIA/AutoFA/pull/63) across two Claude passes. |
+| [antithesishq/bombadil](https://github.com/antithesishq/bombadil) | ✨ [Added modifier keys to `PressKey`](https://github.com/antithesishq/bombadil/pull/456) so browser tests can exercise keyboard shortcuts. |
 | [microsoft/playwright](https://github.com/microsoft/playwright) | ✨ [`toHaveCSS` pseudo-element support](https://github.com/microsoft/playwright/pull/40092) · 🐛 [Windows ZIP MIME type in trace viewer](https://github.com/microsoft/playwright/pull/38629) · 🎨 [dark-mode dropdown fix in UI mode](https://github.com/microsoft/playwright/pull/34186) |
 | [appium/appium](https://github.com/appium/appium) | 🐛 [Clean up sessions when clients disconnect during session creation](https://github.com/appium/appium/pull/22733) |
 | [openai/codex-security](https://github.com/openai/codex-security) | 🐛 [Include the personal account in bulk-scan discovery](https://github.com/openai/codex-security/pull/65) |
@@ -50,6 +52,8 @@ Plus a merged [Appium troubleshooting skill](https://github.com/appium/skills/pu
 
 | Package | Downloads | About |
 |---|---|---|
+| [Playwright Trace AI](https://github.com/JustasMonkev/playwright-trace-ai) · [npm](https://www.npmjs.com/package/playwright-trace-ai) | ![npm](https://img.shields.io/npm/dm/playwright-trace-ai) | Analyzes a failed trace locally and ranks the clues, from failed assertions to network errors. You or your coding agent can read the report without uploading the trace. |
+| [fast-re2](https://github.com/JustasMonkev/fast-re2) · [npm](https://www.npmjs.com/package/fast-re2) | ![npm](https://img.shields.io/npm/dm/fast-re2) | A plain JavaScript alternative to Node’s `re2` package. No native add-ons, build step, or dependencies. |
 | [mcp-accessibility-scanner](https://www.npmjs.com/package/mcp-accessibility-scanner) | ![npm](https://img.shields.io/npm/dm/mcp-accessibility-scanner) | MCP server for automated accessibility scans with Playwright + axe-core |
 | [appium-session-recorder](https://www.npmjs.com/package/appium-session-recorder) | ![npm](https://img.shields.io/npm/dm/appium-session-recorder) | Interactive Appium session recorder with a modern UI |
 | [flaky-test-scorer](https://www.npmjs.com/package/flaky-test-scorer) | ![npm](https://img.shields.io/npm/dm/flaky-test-scorer) | Detects and ranks flaky tests from test-run history, with deterministic evidence and agent-ready JSON |
