@@ -2,6 +2,9 @@
 
 I build **test automation, developer tooling, and AI agent skills** — and I like fixing the tools everyone else relies on. You'll find my merged PRs in Playwright, Selenium, Appium, WebdriverIO, Vitest, axe-core, OpenAI's Codex tooling and other major projects, plus my own packages on npm and skills for AI coding agents. Lately I've been building tools that make flaky and slow test suites debuggable — leak bisection, semantic test selection, flaky-test ranking.
 
+[![Support my work on Ko-fi](https://img.shields.io/badge/Support%20my%20work-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/justasmonkev)
+
+
 ---
 
 ## 🌍 Open Source Contributions
